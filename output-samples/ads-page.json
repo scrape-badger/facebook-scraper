@@ -1,0 +1,204 @@
+{
+  "page_id": "15087023444",
+  "page_name": "Nike",
+  "page_alias": "nike",
+  "page_category": "Sportswear Store",
+  "entity_type": "PERSON_PROFILE",
+  "likes": 39489192,
+  "verification": "BLUE_VERIFIED",
+  "profile_photo": "https://facebook.com/nike",
+  "about": "",
+  "page_is_deleted": false,
+  "hidden_ads": 0,
+  "ig_username": "nike",
+  "ig_followers": 289625129,
+  "ig_verification": true,
+  "page_creation_utc": 1211381496.0,
+  "page_created_at": "2008-05-21T14:51:36Z",
+  "owner": {
+    "id": "10152356643698445",
+    "name": "NIKE, Inc.",
+    "phone_number": null,
+    "address": null
+  },
+  "admin_country_counts": [
+    {
+      "country": "United States",
+      "country_id": "109078688522",
+      "count": 92
+    },
+    {
+      "country": "India",
+      "country_id": "92061054329",
+      "count": 26
+    },
+    {
+      "country": "Argentina",
+      "country_id": "93790763357",
+      "count": 23
+    },
+    {
+      "country": "South Korea",
+      "country_id": "102898199121",
+      "count": 23
+    },
+    {
+      "country": "Brazil",
+      "country_id": "90994063252",
+      "count": 16
+    },
+    {
+      "country": "Mexico",
+      "country_id": "115224736100",
+      "count": 15
+    },
+    {
+      "country": "Japan",
+      "country_id": "92195839502",
+      "count": 14
+    },
+    {
+      "country": "Chile",
+      "country_id": "106248563707",
+      "count": 11
+    },
+    {
+      "country": "Singapore",
+      "country_id": "98055937300",
+      "count": 10
+    },
+    {
+      "country": "Panama",
+      "country_id": "124961712192",
+      "count": 8
+    },
+    {
+      "country": "Colombia",
+      "country_id": "92735937793",
+      "count": 6
+    },
+    {
+      "country": "United Arab Emirates",
+      "country_id": "89207763882",
+      "count": 6
+    },
+    {
+      "country": "Costa Rica",
+      "country_id": "93019184188",
+      "count": 5
+    },
+    {
+      "country": "Ecuador",
+      "country_id": "114837059055",
+      "count": 5
+    },
+    {
+      "country": "Hong Kong",
+      "country_id": "91293064138",
+      "count": 4
+    },
+    {
+      "country": "Philippines",
+      "country_id": "91736443564",
+      "count": 4
+    },
+    {
+      "country": "Russia",
+      "country_id": "106796118976",
+      "count": 4
+    },
+    {
+      "country": "Taiwan",
+      "country_id": "92311338177",
+      "count": 4
+    },
+    {
+      "country": "Uruguay",
+      "country_id": "93255978302",
+      "count": 4
+    },
+    {
+      "country": "Netherlands",
+      "country_id": "92510804409",
+      "count": 2
+    },
+    {
+      "country": "Peru",
+      "country_id": "91645114050",
+      "count": 2
+    },
+    {
+      "country": "United Kingdom",
+      "country_id": "112449756806",
+      "count": 2
+    },
+    {
+      "country": "Australia",
+      "country_id": "109353030906",
+      "count": 1
+    },
+    {
+      "country": "Belarus",
+      "country_id": "229782425120",
+      "count": 1
+    },
+    {
+      "country": "Dominican Republic",
+      "country_id": "92631937884",
+      "count": 1
+    },
+    {
+      "country": "France",
+      "country_id": "95406052401",
+      "count": 1
+    },
+    {
+      "country": "Lebanon",
+      "country_id": "103436035675",
+      "count": 1
+    },
+    {
+      "country": "Malaysia",
+      "country_id": "118876816468",
+      "count": 1
+    },
+    {
+      "country": "Turkey",
+      "country_id": "91221319827",
+      "count": 1
+    },
+    {
+      "country": "Ukraine",
+      "country_id": "98924891206",
+      "count": 1
+    }
+  ],
+  "history": [
+    {
+      "item_type": "NAME_CHANGE",
+      "event_time_utc": 1279327560.0,
+      "event_at": "2010-07-17T00:46:00Z"
+    },
+    {
+      "item_type": "CREATION",
+      "event_time_utc": 1211381496.0,
+      "event_at": "2008-05-21T14:51:36Z"
+    }
+  ],
+  "state_media_country_label": null,
+  "related_pages": [],
+  "ad_spend": {
+    "current_week": null,
+    "lifetime_by_disclaimer": [
+      {
+        "disclaimer": "",
+        "spend": 144394
+      },
+      {
+        "disclaimer": "NIKE, Inc",
+        "spend": 1093362
+      }
+    ],
+    "weekly_by_disclaimer": []
+  }
+}

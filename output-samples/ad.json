@@ -1,0 +1,41 @@
+{
+  "ads": [
+    {
+      "ad_archive_id": "2723246144798476",
+      "collation_id": "1706599884217361",
+      "collation_count": 5,
+      "page_id": "113589525360288",
+      "page_name": "Jordan",
+      "ad_creative_body": "Gravity’s just a suggestion. Show ’em how you fly in the Jordan Space Jam Collection.",
+      "ad_creative_link_title": "Jordan Space Jam Collection",
+      "ad_creative_link_caption": "nike.com",
+      "ad_creative_link_description": "Shop Nike",
+      "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=2723246144798476",
+      "start_date_utc": 1793952000.0,
+      "start_date": "2026-11-06T08:00:00Z",
+      "end_date_utc": 1796112000.0,
+      "end_date": "2026-12-01T08:00:00Z",
+      "is_active": true,
+      "publisher_platforms": [
+        "FACEBOOK",
+        "INSTAGRAM"
+      ],
+      "images": [],
+      "videos": [],
+      "cta_text": "Shop now",
+      "cta_type": "SHOP_NOW",
+      "transparency": {
+        "payer_beneficiary": [],
+        "targets_eu": null,
+        "has_violating_payer_beneficiary": null,
+        "is_ad_taken_down": null,
+        "is_violating_eu_siep": false,
+        "eu_transparency": null
+      }
+    }
+  ],
+  "count": 1,
+  "end_cursor": null,
+  "has_next_page": false,
+  "query": "2723246144798476"
+}
