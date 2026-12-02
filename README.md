@@ -187,7 +187,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/marketplace-search.mjs) · [cURL](examples/curl/marketplace-search.sh) · [Output sample](output-samples/marketplace-search.json) (56 KB)
+[Node.js](examples/nodejs/marketplace-search.mjs) · [cURL](examples/curl/marketplace-search.sh) · [Output sample](output-samples/marketplace-search.json) (55 KB)
 
 ### Browse a Marketplace category
 
@@ -228,7 +228,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/marketplace-category.mjs) · [cURL](examples/curl/marketplace-category.sh) · [Output sample](output-samples/marketplace-category.json) (89 KB)
+[Node.js](examples/nodejs/marketplace-category.mjs) · [cURL](examples/curl/marketplace-category.sh) · [Output sample](output-samples/marketplace-category.json) (88 KB)
 
 ### Get a Page's posts
 
@@ -260,7 +260,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/page-posts.mjs) · [cURL](examples/curl/page-posts.sh) · [Output sample](output-samples/page-posts.json) (7 KB)
+[Node.js](examples/nodejs/page-posts.mjs) · [cURL](examples/curl/page-posts.sh) · [Output sample](output-samples/page-posts.json) (8 KB)
 
 ### Get a post
 
@@ -326,7 +326,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/post-comments.mjs) · [cURL](examples/curl/post-comments.sh) · [Output sample](output-samples/post-comments.json) (7 KB)
+[Node.js](examples/nodejs/post-comments.mjs) · [cURL](examples/curl/post-comments.sh) · [Output sample](output-samples/post-comments.json) (6 KB)
 
 ### Search the Ad Library
 
@@ -363,7 +363,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/ads-search.mjs) · [cURL](examples/curl/ads-search.sh) · [Output sample](output-samples/ads-search.json) (29 KB)
+[Node.js](examples/nodejs/ads-search.mjs) · [cURL](examples/curl/ads-search.sh) · [Output sample](output-samples/ads-search.json) (98 KB)
 
 ### Search advertiser Pages
 
@@ -432,7 +432,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/ad.mjs) · [cURL](examples/curl/ad.sh) · [Output sample](output-samples/ad.json) (1 KB)
+[Node.js](examples/nodejs/ad.mjs) · [cURL](examples/curl/ad.sh) · [Output sample](output-samples/ad.json) (2 KB)
 
 ### Get advertiser Page info
 
@@ -527,23 +527,23 @@ A real response from `GET /v1/facebook/marketplace/search`, trimmed to the first
 {
   "listings": [
     {
-      "id": "1510228427640049",
-      "title": "Road bike (it's not specialized)",
+      "id": "3790925127725162",
+      "title": "Kent RoadTech Road Bike",
       "custom_title": null,
-      "url": "https://www.facebook.com/marketplace/item/1510228427640049/",
-      "price_formatted": "$150",
-      "price_amount": "150.00",
-      "amount_with_offset": "15000",
-      "strikethrough_price": null,
+      "url": "https://www.facebook.com/marketplace/item/3790925127725162/",
+      "price_formatted": "$40",
+      "price_amount": "40.00",
+      "amount_with_offset": "4000",
+      "strikethrough_price": "$60",
       "min_price": null,
       "max_price": null,
       "currency": null,
-      "primary_photo": "https://scontent.fric1-2.fna.fbcdn.net/v/t39.84726-6/931864199_1180600127637740_639871228438268649_n.jpg?stp=c43.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=V6iTOq…",
+      "primary_photo": "https://scontent.fluk1-1.fna.fbcdn.net/v/t39.84726-6/857639733_1151437317239524_4152626250022365830_n.jpg?stp=c43.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=RYV99…",
       "photos": [
-        "https://scontent.fric1-2.fna.fbcdn.net/v/t39.84726-6/931864199_1180600127637740_639871228438268649_n.jpg?stp=c43.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=V6iTOq…"
+        "https://scontent.fluk1-1.fna.fbcdn.net/v/t39.84726-6/857639733_1151437317239524_4152626250022365830_n.jpg?stp=c43.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=RYV99…"
       ],
-      "creation_time_utc": 1795945425.0,
-      "created_at": "2026-11-29T09:43:45Z",
+      "creation_time_utc": 1792736164.0,
+      "created_at": "2026-10-23T06:16:04Z",
       "location_text": "New York, New York",
       "city": "Flushing",
       "state": "NY",
@@ -560,8 +560,8 @@ A real response from `GET /v1/facebook/marketplace/search`, trimmed to the first
       "is_live": true,
       "is_hidden": false,
       "seller": {
-        "id": "pfbid0oCicp5v5nUY7C9qK78B7SPx8FxnKyCkt4ryWk3p88kxTB8ecz5twiWGHD3LhEihl",
-        "name": "Hyeokgi Lee",
+        "id": "61556293995071",
+        "name": "Jamar Carter",
         "url": null,
         "profile_picture": null,
         "is_verified": null,
@@ -580,8 +580,8 @@ A real response from `GET /v1/facebook/marketplace/search`, trimmed to the first
       "media": [
         {
           "type": "photo",
-          "id": "1180600110971075",
-          "url": "https://scontent.fric1-2.fna.fbcdn.net/v/t39.84726-6/931864199_1180600127637740_639871228438268649_n.jpg?stp=c43.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=V6iTOq…",
+          "id": "1151437310572858",
+          "url": "https://scontent.fluk1-1.fna.fbcdn.net/v/t39.84726-6/857639733_1151437317239524_4152626250022365830_n.jpg?stp=c43.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=RYV99…",
           "hd_url": null,
           "thumbnail_url": null,
   …

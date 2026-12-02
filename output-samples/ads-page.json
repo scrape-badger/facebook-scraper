@@ -4,14 +4,14 @@
   "page_alias": "nike",
   "page_category": "Sportswear Store",
   "entity_type": "PERSON_PROFILE",
-  "likes": 39489192,
+  "likes": 39489222,
   "verification": "BLUE_VERIFIED",
   "profile_photo": "https://facebook.com/nike",
   "about": "",
   "page_is_deleted": false,
   "hidden_ads": 0,
   "ig_username": "nike",
-  "ig_followers": 289625129,
+  "ig_followers": 289624790,
   "ig_verification": true,
   "page_creation_utc": 1211381496.0,
   "page_created_at": "2008-05-21T14:51:36Z",
@@ -33,14 +33,14 @@
       "count": 26
     },
     {
-      "country": "Argentina",
-      "country_id": "93790763357",
-      "count": 23
-    },
-    {
       "country": "South Korea",
       "country_id": "102898199121",
       "count": 23
+    },
+    {
+      "country": "Argentina",
+      "country_id": "93790763357",
+      "count": 22
     },
     {
       "country": "Brazil",

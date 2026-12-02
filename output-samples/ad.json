@@ -20,7 +20,10 @@
         "FACEBOOK",
         "INSTAGRAM"
       ],
-      "images": [],
+      "images": [
+        "https://scontent-dfw6-1.xx.fbcdn.net/v/t39.35426-6/889652944_1657323855944229_4004766320439957262_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=lJRg--mqztMQ7kNvwFxoaFp&_nc_oc=AdoEcTQgkXl52ed5_XPbqsE-WzOf7tE0brIxfBo0igS-RlPARCegh1f9RwQynO8HTZ8&_nc_zt=14&_nc_ht=scontent-dfw6-1.xx&_nc_gid=nnHeERvKzfvs98Bd7SzNlA&_nc_ss=79389&oh=00_AQU81gOI2eS6JRQuyog2tViV3Y80bg5VaxM782bQnL93qQ&oe=6B1522D9",
+        "https://scontent-dfw6-1.xx.fbcdn.net/v/t39.35426-6/889340234_1807916967154927_5417457402948931646_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=UCLZwU5YU8EQ7kNvwEzplL4&_nc_oc=AdonKkOOLzoaLG_tsbpO6IrRsCm0VZonxiqZdR9el5YyMfLztYx7t4gNLDiaTLHeyGc&_nc_zt=14&_nc_ht=scontent-dfw6-1.xx&_nc_gid=nnHeERvKzfvs98Bd7SzNlA&_nc_ss=79389&oh=00_AQU00VGTr8gJIUnd9Zz6oY7QUyotqS_N4wSaJg2NTAprcQ&oe=6B1538D3"
+      ],
       "videos": [],
       "cta_text": "Shop now",
       "cta_type": "SHOP_NOW",
